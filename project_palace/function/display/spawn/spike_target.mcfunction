@@ -1,0 +1,1 @@
+execute at @s positioned ^ ^ ^3 run summon minecraft:marker ~ ~ ~ {Tags:["pp.spike_target"]}

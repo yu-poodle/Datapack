@@ -1,0 +1,1 @@
+execute as @e[tag=pp.domain_pillar] at @s run function project_palace:weapons/frostbite/ultimate/pillars/spawn_single_pillar

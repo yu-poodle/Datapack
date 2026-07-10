@@ -1,0 +1,1 @@
+give @a carrot_on_a_stick[custom_name={text:"Ice Ring",italic:false,color:"aqua"},lore=[{text:"A relic of the Ice Queen.",italic:false,color:"gray"}],rarity=epic,unbreakable={},item_model="project_palace:ice_ring",custom_data={project_palace:{ring:"ice_ring"}}]

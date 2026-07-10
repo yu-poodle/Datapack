@@ -1,0 +1,13 @@
+{
+  "condition": "minecraft:match_tool",
+  "predicate": {
+    "items": "minecraft:diamond_sword",
+    "components": {
+      "minecraft:custom_data": {
+        "project_palace": {
+          "weapon": "frostbite"
+        }
+      }
+    }
+  }
+}

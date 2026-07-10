@@ -1,0 +1,1 @@
+give @s diamond_sword[minecraft:custom_name='{"text":"Frostbite Sword","color":"aqua","italic":false}',minecraft:item_model="project_palace:frostbite_sword",minecraft:custom_data={project_palace:{type:"weapon",id:"frostbite"}},minecraft:lore=['{"text":"A blade forged from eternal ice.","color":"gray","italic":false}']]

@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    " I ",
+    "PSP"
+  ],
+  "key": {
+    "I": "minecraft:powder_snow_bucket",
+    "P": "minecraft:packed_ice",
+    "S": "minecraft:diamond_sword"
+  },
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+
+    "components": {
+        "minecraft:custom_name": {
+            "text": "Frostbite Sword",
+            "color": "aqua",
+            "italic": false
+            },
+
+      "minecraft:item_model": "project_palace:frostbite_sword",
+      "minecraft:custom_data": {
+        "project_palace": {
+          "weapon": "frostbite"
+        }
+      },
+        "minecraft:lore": [
+    {
+        "text": "A blade forged from eternal ice.",
+        "color": "gray",
+        "italic": false
+    }
+    ]
+    }
+  }
+}

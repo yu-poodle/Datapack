@@ -1,0 +1,1 @@
+function project_palace:display/animate/ice_spike

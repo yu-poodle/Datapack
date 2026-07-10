@@ -1,0 +1,1 @@
+function project_palace:display/spawn/spike_ice

@@ -1,0 +1,1 @@
+execute as @a[scores={pp.use=1..,pp.energy=25}] run scoreboard players set @s pp.ultimate 1

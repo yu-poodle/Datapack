@@ -1,0 +1,1 @@
+execute as @e[type=marker,tag=pp.frost_domain_center,limit=1] at @s run function project_palace:weapons/frostbite/ultimate/throne/spawn_throne
